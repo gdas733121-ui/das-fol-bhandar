@@ -1,0 +1,593 @@
+<!DOCTYPE html>
+<html lang="en-IN">
+<head>
+    <meta charset="UTF-8">
+<link rel="icon" type="image/png" href="./das-fol-bhandar-logo.png?v=2">
+    <meta name="viewport"
+content="width=device-width, initial-scale=1.0">
+     <title>Das Fol Bhandar | Fresh Fruits & Dry Fruits in Buniadpur</title>
+<meta name="description" content="Das Fol Bhandar in Buniadpur, Dakshin Dinajpur offers fresh fruits and quality dry fruits. Contact us on WhatsApp for orders.">
+<meta name="keywords" content="Das Fol Bhandar, Fruits Shop Buniadpur, Fresh Fruits, Dry Fruits, Buniadpur">
+<meta name="author" content="Das Fol Bhandar">
+<meta name="robots" content="index, follow">
+<meta property="og:title" content="Das Fol Bhandar - Fresh Fruits & Dry Fruits">
+<meta property="og:description" content="Fresh fruits and quality dry fruits in Buniadpur, Dakshin Dinajpur.">
+<meta property="og:type" content="website">
+<style>
+* {
+    box-sizing: border-box;
+}
+.fruit-container {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+}
+.fruit-container img {
+    width: 100%;
+    height: 170px;
+    object-fit: contain;
+    border-radius: 12px;
+    margin-bottom: 10px;
+}
+.fruit-card {
+    background-color: white;
+    border: none;
+    border-radius: 18px;
+    padding: 12px;
+    text-align: center;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.12);
+    transition: 0.3s;
+}
+.fruit-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 20px rgba(0,0,0,0.18);
+}
+body {
+    background: linear-gradient(to bottom, #fff8e7, #e8f5e9);
+    font-family: Arial, sans-serif;
+    text-align: center;
+    margin: 0;
+    padding: 20px;
+}
+h1 {
+    color: white;
+    font-size: 38px;
+    font-weight: bold;
+    text-shadow: 2px 2px 4px rgba(0,0,0,0.15);
+}
+h2 {
+    color: #E67E22;
+    font-size: 26px;
+    font-weight: bold;
+}
+p {
+   font-size:20px;
+}
+.price {
+    color: darkgreen;
+    font-size: 22px;
+    font-weight: bold;
+}
+.details {
+    color: #555;
+    font-size: 15px;
+}
+#cartItems {
+    background: white;
+    padding: 20px;
+    margin: 15px auto;
+    border-radius: 15px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.12);
+    max-width: 600px;
+    line-height: 3;
+    font-size: 17px;
+}
+button {
+    background-color: #128C7E;
+    color: white;
+    border: none;
+    padding: 12px 18px;
+    border-radius: 25px;
+    font-size: 15px;
+    font-weight: bold;
+    cursor: pointer;
+}
+button:hover {
+    background-color: #075E54;
+    transform: scale(1.05);
+}
+footer {
+    background-color: #145A32;
+    color: white;
+    padding: 15px;
+    margin-top: 30px;
+    border-radius: 12px;
+}
+
+footer p {
+    font-size: 14px;
+}
+@media (max-width: 600px) {
+    .fruit-container {
+        grid-template-columns: 1fr;
+    }
+
+    h1 {
+        font-size: 30px;
+    }
+
+    h2 {
+        font-size: 23px;
+    }
+
+    .fruit-container img {
+        height: 180px;
+    }
+}
+header {
+    background: #145A32;
+    color: white;
+    padding: 35px 15px;
+    border-radius: 15px;
+    margin-bottom: 25px;
+box-shadow: 0 5px 18px rgba(0,0,0,0.2);
+}
+header p {
+    font-size: 16px;
+    color: #FFD700;
+    margin-bottom: 0;
+}
+nav {
+    background: white;
+    padding: 15px;
+    border-radius: 12px;
+    margin-bottom: 25px;
+    box-shadow: 0 3px 10px rgba(0,0,0,0.1);
+}
+
+nav a {
+    color: #145A32;
+    text-decoration: none;
+    font-size: 16px;
+    font-weight: bold;
+    padding: 10px 16px;
+    border-radius: 25px;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    background: #145A32;
+    color: white;
+}
+nav {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+.search-box {
+    margin: 20px auto;
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+}
+
+.search-box input {
+    width: 65%;
+    padding: 12px;
+    border: 2px solid #145A32;
+    border-radius: 25px;
+    font-size: 16px;
+}
+
+.search-box button {
+    padding: 12px 18px;
+}
+@media (max-width: 600px) {
+    .search-box {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .search-box input {
+        width: 100%;
+    }
+
+    .search-box button {
+        width: 100%;
+    }
+}
+@media (max-width: 600px) {
+    .fruit-card button {
+        width: 100%;
+        margin-top: 8px;
+    }
+
+    .fruit-card {
+        padding: 15px;
+    }
+}
+@media (max-width: 600px) {
+    body {
+        padding: 10px;
+    }
+
+    header {
+        padding: 25px 10px;
+    }
+
+    h1 {
+        font-size: 28px;
+    }
+
+    h2 {
+        font-size: 22px;
+    }
+}
+.whatsapp-button {
+    transition: 0.3s ease;
+}
+
+.whatsapp-button:hover {
+    background: #1ebe5d !important;
+    transform: scale(1.08);
+}
+</style>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+</head>
+<body>
+<div id="home"></div>
+<header style="text-align:center; padding:25px 15px;">
+    <h1>Das Fol Bhandar</h1>
+<p style="margin:10px 0 0; font-size:16px; letter-spacing:0.5px;">Fresh Fruits & Quality Dry Fruits</p>
+</header>
+<img src="shop-banner.png"
+alt="Das Fol Bhandar Fresh Fruits Banner"
+style="width:100%; height:auto; display:block; margin:20px auto; border-radius:15px;">
+<nav>
+    <a href="#home">Home</a>
+    <a href="#fresh-fruits">Fresh Fruits</a>
+    <a href="#dry-fruits">Dry Fruits</a>
+    <a href="#cart">🛒 My Cart (<span id="cartCount">0</span>)</a>
+</nav>
+<div class="search-box">
+    <input type="text" id="searchInput" placeholder="Search fruits..." onkeydown="if(event.key==='Enter') searchFruit()">
+    <button onclick="searchFruit()">Search</button>
+</div>
+    <h2>WelCome To Das Fol Bhandar</h2>
+    <p>Fresh Fruits and Quality Dry Fruits</p>
+<p class="details">Freshness You Can Trust, Quality You Deserve!</p>
+<p class="details">📍 Buniadpur, New Bus Stand, Dakshin Dinajpur</p>
+<p class="details">📞 Contact: +91 6294593413</p>
+<p class="details">🕒 Opening Hours: 6:00 AM – 10:00 PM</p>
+<h2 id="fresh-fruits">Our Fresh Fruits</h2>
+<div class="fruit-container">
+ <div class="fruit-card">
+    <p>Apple</p>
+    <img
+src="https://t3.ftcdn.net/jpg/08/47/96/42/360_F_847964258_Ex5jh6m1ZsWVWsz32HhP2T6aSiWjp0zu.jpg" alt="Whole and cut red apple" width="250">
+<p class="price">Multiple Varieties Available</p>
+<select class="quality">
+    <option value="">Select Quality</option>
+    <option value="Premium">Premium Quality</option>
+    <option value="Standard">Standard Quality</option>
+    <option value="Regular">Regular Quality</option>
+</select>
+<p class="details">Different quality and sizes available</p>
+<a href="https://wa.me/916294593413?text=I%20want%20to%20order%20Apple"
+target="_blank">
+<button>Order on WhatsApp</button>
+</a>
+<button onclick="addToCart('Apple - ' + this.parentElement.querySelector('.quality').value)">Add to Cart</button>
+</div>
+<div class="fruit-card">    
+<p>Pomegranate (Bedana)</p>
+    <img
+src="https://images.rawpixel.com/image_800/cHJpdmF0ZS9sci9pbWFnZXMvd2Vic2l0ZS8yMDI2LTAzL3Jhd3BpeGVsb2ZmaWNlNF9hX3JlYWxpc3RpY19waG90b19vZl9wb21lZ3JhbmF0ZV93aG9sZV9mcnVpdF93aV83ZmNmZmY4Mi02MTkzLTQ5MjktOTc3MS0zY2Y0ZWFiOTgwYmRfMS5qcGc.jpg" alt="Pomegranate" width="200">
+<p class="price">Multiple Varieties Available</p>
+<select class="quality">
+    <option value="">Select Quality</option>
+    <option value="Premium">Premium Quality</option>
+    <option value="Standard">Standard Quality</option>
+    <option value="Regular">Regular Quality</option>
+</select>
+<p class="details">Different quality and sizes available</p>
+
+<a href="https://wa.me/916294593413?text=I%20want%20to%20order%20Bedana" target="_blank">
+<button>Order on WhatsApp</button>
+</a>
+<button onclick="addToCart('Bedana')">Add to Cart</button>
+</div>
+<div class="fruit-card">
+    <p>Mousambi</p>
+    <img
+src="https://foodstories-backend-production.s3.ap-south-1.amazonaws.com/fs_/media/catalog/product/PDP/1000000847-1.jpg" alt="Fresh Mousambi" width="250">
+<p class="price">Multiple Varieties Available</p>
+
+<p class="details">Different quality and sizes available</p>
+
+<a href="https://wa.me/916294593413?text=I%20want%20to%20order%20Mousambi" target="_blank">
+<button>Order on WhatsApp</button>
+</a>
+<button onclick="addToCart('Mousambi')">Add to Cart</button>
+</div>
+<div class="fruit-card">
+    <p>Banana</p>
+    <img
+src="https://commons.wikimedia.org/wiki/Special:FilePath/Banana.png" alt="Fresh Banana" width="250">
+<p class="price">Multiple Varieties Available</p>
+
+<p class="details">Different quality and sizes available</p>
+
+<a href="https://wa.me/916294593413?text=I%20want%20to%20order%20Banana" target="_blank">
+<button>Order on WhatsApp</button>
+</a>
+<button onclick="addToCart('Banana')">Add to Cart</button>
+</div>
+</div>
+<h2 id="dry-fruits">Our Dry Fruits</h2>
+<div class="fruit-container">
+<div class="fruit-card">
+    <p>Dates</p>
+    <img
+src="https://pngimg.com/uploads/dates/dates_PNG11045.png" alt="Dried Dates"width="250">
+<p class="price">Multiple Varieties Available</p>
+
+<p class="details">Different quality and sizes available</p>
+
+<a href="https://wa.me/916294593413?text=I%20want%20to%20order%20Dates" target="_blank">
+<button>Order on WhatsApp</button>
+</a>
+<button onclick="addToCart('Dates')">Add to Cart</button>
+</div>
+<div class="fruit-card">
+    <p>Raisins</p>
+    <img 
+src="https://pnggallery.com/wp-content/uploads/raisins-01.png" alt="Raisins"width="250">
+<p class="price">Multiple Varieties Available</p>
+
+<p class="details">Different quality and sizes available</p>
+
+<a href="https://wa.me/916294593413?text=I%20want%20to%20order%20Raisins" target="_blank">
+<button>Order on WhatsApp</button>
+</a>
+<button onclick="addToCart('Raisins')">Add to Cart</button>
+</div>
+<div class="fruit-card">
+    <p>Cashew Nuts</p>
+    <img 
+src="https://pngimg.com/uploads/cashew/cashew_PNG11.png" alt="Cashew Nuts"width="250">
+<p class="price">Multiple Varieties Available</p>
+
+<p class="details">Different quality and sizes available</p>
+
+<a href="https://wa.me/916294593413?text=I%20want%20to%20order%20Cashew%20Nuts" target="_blank">
+<button>Order on WhatsApp</button>
+</a>
+<button onclick="addToCart('Cashew Nuts')">Add to Cart</button>
+</div>
+<div class="fruit-card">
+    <p>Almonds</p>
+    <img 
+src="https://pngimg.com/uploads/almond/almond_PNG1.png" alt="Almonds"width="250">
+<p class="price">Multiple Varieties Available</p>
+
+<p class="details">Different quality and sizes available</p>
+
+<a href="https://wa.me/916294593413?text=I%20want%20to%20order%20Almonds" target="_blank">
+<button>Order on WhatsApp</button>
+</a>
+<button onclick="addToCart('Almonds')">Add to Cart</button>
+</div>
+<div class="fruit-card">
+    <p>Pistachios</p>
+    <img 
+src="https://pngimg.com/uploads/pistachio/pistachio_PNG1.png" alt="Pistachios"width="250">
+<p class="price">Multiple Varieties Available</p>
+
+<p class="details">Different quality and sizes available</p>
+
+<a href="https://wa.me/916294593413?text=I%20want%20to%20order%20Pistachios" target="_blank">
+<button>Order on WhatsApp</button>
+</a>
+<button onclick="addToCart('Pistachios')">Add to Cart</button>
+</div>
+<div class="fruit-card">
+    <p>Walnuts</p>
+    <img 
+src="https://cdn.pixabay.com/photo/2016/01/06/15/27/walnut-1124332_1280.jpg"
+alt="Whole Walnuts"
+width="250">
+<p class="price">Multiple Varieties Available</p>
+
+<p class="details">Different quality and sizes available</p>
+
+<a href="https://wa.me/916294593413?text=I%20want%20to%20order%20Walnuts" target="_blank">
+<button>Order on WhatsApp</button>
+</a>
+<button onclick="addToCart('Walnuts')">Add to Cart</button>
+</div>
+</div>
+<h2 id="cart">🛒 My Shopping Cart</h2>
+<div id="cartItems">
+    Your cart is empty.
+</div>
+<button onclick="sendOrderToWhatsApp()">
+    Order Full Cart on WhatsApp
+</button>
+<h2>About Us</h2>
+<div class="fruit-card">
+    <p>Welcome to Das Fol Bhandar!</p>
+    <p class="details">
+        We provide fresh fruits and quality dry fruits
+        with care and dedication.
+        Your trust and satisfaction are our priority.
+    </p>
+</div>
+<h2>Customer Reviews</h2>
+<div class="fruit-card">
+    <p>⭐ We Value Your Feedback</p>
+    <p class="details">
+        Have you shopped with us?
+        Share your experience with Das Fol Bhandar.
+        Your feedback helps us improve!
+    </p>
+    <a href="https://wa.me/916294593413?text=Hello%20Das%20Fol%20Bhandar,%20I%20want%20to%20share%20my%20feedback."
+       target="_blank">
+        <button>Share Your Feedback</button>
+    </a>
+</div>
+<h2>Contact Us</h2>
+<div class="fruit-card">
+    <p>📞 Phone: +91 6294593413</p>
+    <p>📍 Buniadpur, New Bus Stand, Dakshin Dinajpur</p>
+    <p>🕒 Open: 6:00 AM – 10:00 PM</p>
+    <a href="https://wa.me/916294593413" target="_blank">
+        <button>Chat on WhatsApp</button>
+    </a>
+</div>
+<h2>Seasonal Fruits</h2>
+<div class="fruit-card">
+    <p>🍊 Seasonal Fruits</p>
+    <p class="details">
+        Fresh seasonal fruits available at Das Fol Bhandar.
+        Contact us to know today's availability.
+    </p>
+    <a href="https://wa.me/916294593413?text=Hello,%20which%20seasonal%20fruits%20are%20available%20today?"
+       target="_blank">
+        <button>Check Availability</button>
+    </a>
+</div>
+<footer>
+<a href="https://wa.me/916294593413"
+class="whatsapp-button"
+title="Order on WhatsApp"
+target="_blank"
+rel="noopener noreferrer"
+style="
+position:fixed;
+bottom:20px;
+right:20px;
+background:#25D366;
+color:white;
+padding:15px 18px;
+border-radius:50px;
+text-decoration:none;
+font-weight:bold;
+font-size:16px;
+box-shadow:0 4px 12px rgba(0,0,0,0.25);
+z-index:9999;">
+<i class="fa-brands fa-whatsapp"></i> WhatsApp
+</a>
+<p>
+    <a href="https://www.facebook.com/share/1JsHeNnZxd/"
+       target="_blank"
+       rel="noopener noreferrer"
+       style="color:white; text-decoration:none; font-weight:bold;">
+       <i class="fa-brands fa-facebook"></i> Facebook Page
+    </a>
+</p>
+<p>
+    <a href="https://www.instagram.com/dasfolbhander?evlk=ajJra3BxZHpqeXhn"
+       target="_blank"
+       rel="noopener noreferrer"
+       style="color:white; text-decoration:none; font-weight:bold;">
+       <i class="fa-brands fa-instagram"></i> Instagram Page
+    </a>
+</p>
+    <p>© 2026 Das Fol Bhandar. All Rights Reserved.</p>
+    <p>Thank You for Visiting Us!</p>
+</footer>
+<script>
+function searchFruit() {
+    let input = document.getElementById("searchInput").value.toLowerCase();
+    let cards = document.querySelectorAll(".fruit-container .fruit-card");
+    let found = false;
+    cards.forEach(function(card) {
+        let name = card.querySelector("p").innerText.toLowerCase();
+if (input === "") {
+    card.style.display = "block";
+    return;
+}
+        if (name.includes(input)) {
+            card.style.display = "block";
+        found = true;
+        } else {
+            card.style.display = "none";
+        }
+    });
+    if (!found && input !== "") {
+    alert("No products found!");
+}
+}
+let cart = JSON.parse(localStorage.getItem("cart")) || [];
+
+function addToCart(item) {
+    let existingItem = cart.find(product => product.name === item);
+
+    if (existingItem) {
+        existingItem.quantity++;
+    } else {
+        cart.push({name: item, quantity: 1});
+    }
+
+    showCart();
+}
+function sendOrderToWhatsApp() {
+    if (cart.length === 0) {
+        alert("Your cart is empty!");
+        return;
+    }
+
+    let message = "Hello Das Fol Bhandar, I want to order:\n\n";
+
+    cart.forEach(function(item) {
+        message += item.name + " - Quantity: " + item.quantity + "\n";
+    });
+
+    message += "\nPlease confirm my order.";
+
+    let url = "https://wa.me/916294593413?text=" + encodeURIComponent(message);
+
+    window.open(url, "_blank");
+}
+function showCart() {
+localStorage.setItem("cart", JSON.stringify(cart));
+    document.getElementById("cartCount").innerText =
+        cart.reduce((total, item) => total + item.quantity, 0);
+
+    let cartItems = document.getElementById("cartItems");
+
+    if (cart.length === 0) {
+        cartItems.innerHTML = "Your cart is empty.";
+        return;
+    }
+
+    cartItems.innerHTML = cart.map((item, index) =>
+        '<div style="background:#f1f8e9; padding:12px; margin:10px 0; border-radius:12px;">' +
+        '<strong>' + item.name + '</strong>' +
+        '<br>Quantity: ' + item.quantity +
+        '<br><button onclick="changeQuantity(' + index + ', -1)">−</button> ' +
+        '<button onclick="changeQuantity(' + index + ', 1)">+</button> ' +
+        '<button onclick="removeFromCart(' + index + ')">Remove</button>' +
+        '</div>'
+    ).join("");
+} 
+function changeQuantity(index, amount) {
+    cart[index].quantity += amount;
+
+    if (cart[index].quantity <= 0) {
+        cart.splice(index, 1);
+    }
+
+    showCart();
+}
+function removeFromCart(index) {
+    cart.splice(index, 1);
+    showCart();
+}
+document.getElementById("searchInput").addEventListener("input", searchFruit);
+showCart();
+</script>
+</body>
+</html>
